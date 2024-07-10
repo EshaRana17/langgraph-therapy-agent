@@ -1,0 +1,25 @@
+{
+  "session_id": "a3f2b1c9",
+  "user_id": "u7d4e812",
+  "presenting_concern": "I've been feeling really low lately. I don't want to do anything, I stopped going to the gym, and I keep cancelling plans with friends. It feels like nothing is worth the effort anymore.",
+  "emotion_scores": {
+    "joy": 0.0182,
+    "sadness": 0.7891,
+    "anger": 0.0341,
+    "fear": 0.0812,
+    "disgust": 0.0421,
+    "surprise": 0.0112,
+    "neutral": 0.0241
+  },
+  "dominant_emotion": "sadness",
+  "risk_flag": false,
+  "cbt_technique": "Behavioral Activation",
+  "cbt_response": "I hear how heavy things have been feeling lately, and I want you to know that what you're describing — withdrawing from activities you used to enjoy, the sense that effort doesn't feel worth it — is something many people experience, and it makes complete sense that it's been hard.\n\nBehavioral Activation is a technique that directly addresses this pattern. Depression creates a cycle: low mood leads to withdrawal, which reduces positive experiences, which deepens the low mood. By gently re-introducing small, meaningful activities, we can interrupt that cycle. It's not about 'forcing yourself to be happy' — it's about taking small actions that create small sparks of energy and connection.\n\n**Behavioral Activation — Exercises:**\n1. Activity monitoring: track what you do and rate your mood (0-10) after each activity.\n2. Schedule one pleasurable activity today, no matter how small (5-min walk, calling a friend).\n3. Notice the connection between action and mood — movement creates momentum.",
+  "session_summary": {
+    "dominant_emotion": "sadness",
+    "techniques_used": ["Behavioral Activation"],
+    "risk_flag": false,
+    "session_length": 2,
+    "suggested_followup": "Practice the Behavioral Activation exercises daily for one week and consider speaking with a licensed therapist or counselor to build on this progress."
+  }
+}
